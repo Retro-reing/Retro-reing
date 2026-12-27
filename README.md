@@ -16,5 +16,5 @@ Android 向けの国産レトロ PC エミュレータシリーズ **| Re** を�
 
 ## 🔗 Links
 
-- **公式ポータル（動作確認一覧・詳細案内）：** `https://retro-reing.github.io`
+- **公式ポータル（動作確認一覧・詳細案内）：** https://retro-reing.github.io
 - **開発者ブログ（note）：** https://note.com/retro_reing
