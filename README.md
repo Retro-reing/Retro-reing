@@ -18,3 +18,7 @@ Android 向けの国産レトロ PC エミュレータシリーズ **| Re** を�
 
 - **公式ポータル（動作確認一覧・詳細案内）：** https://retro-reing.github.io
 - **開発者ブログ（note）：** https://note.com/retro_reing
+- If you enjoy the **| Re** series, consider supporting ongoing development on Ko-fi!  
+「| Re」シリーズを気に入っていただけましたら、Ko-fi からの応援がとても励みになります。
+
+[![Support on Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Retro--reing-ff5c9a?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/retro_reing)
