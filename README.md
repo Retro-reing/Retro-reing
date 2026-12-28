@@ -2,7 +2,7 @@
 
 名機たちの記憶を、現代のデバイスへ。  
 Android 向けの国産レトロ PC エミュレータシリーズ **| Re** を開発・公開しています。
-
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/retro_reing)
 ---
 
 ## 📱 Apps
